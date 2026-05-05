@@ -1,0 +1,20 @@
+# Виртуальные окружения Python
+.venv/
+venv/
+env/
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+
+# Настройки IDE (PyCharm, VSCode)
+.idea/
+.vscode/
+
+# Скачанные модели MediaPipe
+*.task
+.cache/
+
+# Системные файлы macOS / Windows
+.DS_Store
+Thumbs.db
