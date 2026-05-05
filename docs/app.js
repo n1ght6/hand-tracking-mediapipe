@@ -49,8 +49,8 @@ function startCamera() {
     const constraints = {
       video: {
         facingMode: "user",
-        width: { ideal: 480 },
-        height: { ideal: 720 }
+        width: { ideal: 720 },
+        height: { ideal: 1280 }
       }
     }; // Селфи-камера
 
